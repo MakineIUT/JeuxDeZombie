@@ -1,2 +1,2 @@
 # JeuxDeZombie
-shouter à la troiseme personne C#
+shooter à la troisième personne C#
